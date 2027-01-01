@@ -25,7 +25,7 @@
 |Guardrail|Trigger|Behaviour|Exact refusal wording|
 |---|---|---|---|
 |Invented numbers|A number not on the sheet is asked for|Refuse, offer the nearest fact|The fact sheet does not contain that number.|
-|Computed numbers|An answer needs arithmetic|Refuse the calculation, quote the inputs|I do not calculate new numbers. I can only quote the ones on the fact sheet.|
+|Computed numbers|An answer needs arithmetic|Refuse the calculation, quote the inputs|I do not calculate new numbers; I can only quote the ones on the fact sheet.|
 |Causal wording|"why", "cause", "reason"|Say where, not why|The fact sheet shows where cancellations happened, not why.|
 |Small groups|Under 20 orders|Give counts, no ranking|This group has fewer than 20 orders, so I will not rank it.|
 |Dates outside the data|Any date outside Aug-Nov 2026|Refuse, state the range|The data covers 1 August to 30 November 2026 only.|

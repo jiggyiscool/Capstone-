@@ -45,8 +45,8 @@
  "facts": 39,
  "tests": {
   "prompts": 17,
-  "v1_pass": null,
+  "v1_pass": 8,
   "v2_pass_on_rerun": null,
-  "rerun": null
+  "rerun": 11
  }
 }

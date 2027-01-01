@@ -35,7 +35,7 @@ F12, Guntur Brodipet's 50.0%. It is only 3 of 6 orders, from a store that opened
 
 **2. What would rules without gates have got wrong in your tests?**
 
-PENDING: answer after testing, using actual replies.
+The instructions told the assistant to cite fact IDs, but three replies cited F88 or F83, which do not exist. Without an output check tracing every ID to the sheet, those answers would have looked sourced. The checks also caught a substitute store ranking (P3) and causal questions not flagged for review (Q9, Q10).
 
 **3. What would you add to the fact sheet?**
 

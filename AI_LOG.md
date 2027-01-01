@@ -3,7 +3,7 @@
 ## Tools
 
 - Claude (chat, with code execution): ran the data script, cleaned and checked the data, and drafted the SQL, fact sheet, assistant instructions and written files.
-- TODO: the free assistant used for the test runs.
+- ChatGPT: answered the 17 test prompts.
 
 ## Chat logs
 
